@@ -19,6 +19,7 @@ const terminal = {
     - rct3: Open InfOS on my RCT3 Patch that I built 
     - twitch: Open my Stream on Twitch.tv
     - vyleybot: Open InfOS on VyleyBot - My custom made twitch bot for my stream!
+    - revivial: Revivial - a virtual universe to follow along with! [IN DEVELOPMENT]
     - youtube: Open my Youtube channel
     - kofi: Like what I do? Support me!
     - inspo: Check out @Vivi4n's website (that's where I got the inspo/"stole" some of the code)
@@ -91,6 +92,20 @@ const terminal = {
             return {
                 type: 'system',
                 content: 'Opening InfOS:VyleyBot...'
+            };
+        },
+        revivial: () => {
+            window.open('revivial/index.html', '_blank');
+            return {
+                type: 'system',
+                content: 'Opening InfOS:Revivial...'
+            };
+        },
+        secret: () => {
+            window.open('champlete/index.html', '_blank');
+            return {
+                type: 'system',
+                content: 'Opening InfOS:Champlete INFO...'
             };
         },
         youtube: () => {

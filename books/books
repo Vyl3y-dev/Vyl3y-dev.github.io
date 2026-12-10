@@ -1,0 +1,15 @@
+books/
+├── index.html
+├── review.html
+├── css/
+│   ├── library.css
+│   └── review.css
+├── js/
+│   ├── library.js
+│   └── review.js
+├── data/
+│   └── books.json
+├── reviews/
+│   └── example-book.json
+└── images/
+    └── covers/
