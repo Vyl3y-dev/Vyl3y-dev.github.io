@@ -101,7 +101,7 @@ const terminal = {
                 content: 'Opening InfOS:Revivial...'
             };
         },
-        secret: () => {
+        champlete: () => {
             window.open('champlete/index.html', '_blank');
             return {
                 type: 'system',

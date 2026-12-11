@@ -12,6 +12,7 @@
   --warning: #f1c96a;
   --max-width: 980px;
   --suppcolor: #0ac8b9;
+  --hover-button: #f0e6d2;
 }
 
 
@@ -38,7 +39,7 @@ body {
 main {
   width: min(calc(100% - 36px), var(--max-width));
   margin: 0 auto;
-  padding: 34px 0 64px;
+  padding: 34px 0 0;
 }
 
 .app-icon {
@@ -135,24 +136,23 @@ p, h4 { margin: 0 0 16px; }
   color: #07120d;
 }
 
-.button.primary:hover { background: #7ce0ae; }
+.button.primary:hover { background: var(--hover-button); }
 .button.secondary { background: var(--surface-soft); }
 
-.check-list,
-.steps {
+.star-list{
   margin: 18px 0 0;
   padding: 0;
   list-style: none;
 }
 
-.check-list li {
+.star-list li {
   position: relative;
   margin: 10px 0;
   padding-left: 28px;
 }
 
-.check-list li::before {
-  content: "✓";
+.star-list li::before {
+  content: "✦";
   position: absolute;
   left: 0;
   color: var(--accent);
@@ -197,7 +197,7 @@ code {
 .more-projects {
     max-width: 1100px;
     margin: 0 auto;
-    padding: 4rem 2rem;
+    padding: 0 2rem 2rem;
 }
 
 .more-projects .section-heading {
